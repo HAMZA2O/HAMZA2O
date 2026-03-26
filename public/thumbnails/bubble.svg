@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <!-- Dark background -->
+  <rect width="400" height="300" fill="#1a1a2e"/>
+
+  <!-- Bubble grid - 10 columns x 7 rows of colorful bubbles -->
+  <!-- Row 1 (y=40) -->
+  <circle cx="40" cy="40" r="17" fill="#e74c3c" stroke="#c0392b" stroke-width="2"/>
+  <circle cx="40" cy="40" r="8" fill="#ff6b6b" opacity="0.5"/>
+  <circle cx="80" cy="40" r="17" fill="#3498db" stroke="#2980b9" stroke-width="2"/>
+  <circle cx="80" cy="40" r="8" fill="#74b9ff" opacity="0.5"/>
+  <circle cx="120" cy="40" r="17" fill="#2ecc71" stroke="#27ae60" stroke-width="2"/>
+  <circle cx="120" cy="40" r="8" fill="#55efc4" opacity="0.5"/>
+  <circle cx="160" cy="40" r="17" fill="#f39c12" stroke="#e67e22" stroke-width="2"/>
+  <circle cx="160" cy="40" r="8" fill="#fdcb6e" opacity="0.5"/>
+  <circle cx="200" cy="40" r="17" fill="#9b59b6" stroke="#8e44ad" stroke-width="2"/>
+  <circle cx="200" cy="40" r="8" fill="#d2a8ff" opacity="0.5"/>
+  <circle cx="240" cy="40" r="17" fill="#e74c3c" stroke="#c0392b" stroke-width="2"/>
+  <circle cx="240" cy="40" r="8" fill="#ff6b6b" opacity="0.5"/>
+  <circle cx="280" cy="40" r="17" fill="#1abc9c" stroke="#16a085" stroke-width="2"/>
+  <circle cx="280" cy="40" r="8" fill="#00cec9" opacity="0.5"/>
+  <circle cx="320" cy="40" r="17" fill="#f39c12" stroke="#e67e22" stroke-width="2"/>
+  <circle cx="320" cy="40" r="8" fill="#fdcb6e" opacity="0.5"/>
+  <circle cx="360" cy="40" r="17" fill="#3498db" stroke="#2980b9" stroke-width="2"/>
+  <circle cx="360" cy="40" r="8" fill="#74b9ff" opacity="0.5"/>
+
+  <!-- Row 2 (offset, y=80) -->
+  <circle cx="60" cy="80" r="17" fill="#2ecc71" stroke="#27ae60" stroke-width="2"/>
+  <circle cx="60" cy="80" r="8" fill="#55efc4" opacity="0.5"/>
+  <circle cx="100" cy="80" r="17" fill="#9b59b6" stroke="#8e44ad" stroke-width="2"/>
+  <circle cx="100" cy="80" r="8" fill="#d2a8ff" opacity="0.5"/>
+  <circle cx="140" cy="80" r="17" fill="#e74c3c" stroke="#c0392b" stroke-width="2"/>
+  <circle cx="140" cy="80" r="8" fill="#ff6b6b" opacity="0.5"/>
+  <circle cx="180" cy="80" r="17" fill="#3498db" stroke="#2980b9" stroke-width="2"/>
+  <circle cx="180" cy="80" r="8" fill="#74b9ff" opacity="0.5"/>
+  <circle cx="220" cy="80" r="17" fill="#f39c12" stroke="#e67e22" stroke-width="2"/>
+  <circle cx="220" cy="80" r="8" fill="#fdcb6e" opacity="0.5"/>
+  <circle cx="260" cy="80" r="17" fill="#1abc9c" stroke="#16a085" stroke-width="2"/>
+  <circle cx="260" cy="80" r="8" fill="#00cec9" opacity="0.5"/>
+  <circle cx="300" cy="80" r="17" fill="#9b59b6" stroke="#8e44ad" stroke-width="2"/>
+  <circle cx="300" cy="80" r="8" fill="#d2a8ff" opacity="0.5"/>
+  <circle cx="340" cy="80" r="17" fill="#2ecc71" stroke="#27ae60" stroke-width="2"/>
+  <circle cx="340" cy="80" r="8" fill="#55efc4" opacity="0.5"/>
+
+  <!-- Row 3 (y=120) -->
+  <circle cx="40" cy="120" r="17" fill="#f39c12" stroke="#e67e22" stroke-width="2"/>
+  <circle cx="40" cy="120" r="8" fill="#fdcb6e" opacity="0.5"/>
+  <circle cx="80" cy="120" r="17" fill="#e74c3c" stroke="#c0392b" stroke-width="2"/>
+  <circle cx="80" cy="120" r="8" fill="#ff6b6b" opacity="0.5"/>
+  <circle cx="120" cy="120" r="17" fill="#3498db" stroke="#2980b9" stroke-width="2"/>
+  <circle cx="120" cy="120" r="8" fill="#74b9ff" opacity="0.5"/>
+  <circle cx="160" cy="120" r="17" fill="#2ecc71" stroke="#27ae60" stroke-width="2"/>
+  <circle cx="160" cy="120" r="8" fill="#55efc4" opacity="0.5"/>
+  <!-- Gap in row 3 (burst bubbles) -->
+  <circle cx="240" cy="120" r="17" fill="#9b59b6" stroke="#8e44ad" stroke-width="2"/>
+  <circle cx="240" cy="120" r="8" fill="#d2a8ff" opacity="0.5"/>
+  <circle cx="280" cy="120" r="17" fill="#e74c3c" stroke="#c0392b" stroke-width="2"/>
+  <circle cx="280" cy="120" r="8" fill="#ff6b6b" opacity="0.5"/>
+  <circle cx="320" cy="120" r="17" fill="#1abc9c" stroke="#16a085" stroke-width="2"/>
+  <circle cx="320" cy="120" r="8" fill="#00cec9" opacity="0.5"/>
+  <circle cx="360" cy="120" r="17" fill="#f39c12" stroke="#e67e22" stroke-width="2"/>
+  <circle cx="360" cy="120" r="8" fill="#fdcb6e" opacity="0.5"/>
+
+  <!-- Row 4 (offset, y=160) -->
+  <circle cx="60" cy="160" r="17" fill="#3498db" stroke="#2980b9" stroke-width="2"/>
+  <circle cx="60" cy="160" r="8" fill="#74b9ff" opacity="0.5"/>
+  <circle cx="100" cy="160" r="17" fill="#2ecc71" stroke="#27ae60" stroke-width="2"/>
+  <circle cx="100" cy="160" r="8" fill="#55efc4" opacity="0.5"/>
+  <!-- Gaps -->
+  <circle cx="220" cy="160" r="17" fill="#e74c3c" stroke="#c0392b" stroke-width="2"/>
+  <circle cx="220" cy="160" r="8" fill="#ff6b6b" opacity="0.5"/>
+  <circle cx="260" cy="160" r="17" fill="#9b59b6" stroke="#8e44ad" stroke-width="2"/>
+  <circle cx="260" cy="160" r="8" fill="#d2a8ff" opacity="0.5"/>
+  <circle cx="340" cy="160" r="17" fill="#f39c12" stroke="#e67e22" stroke-width="2"/>
+  <circle cx="340" cy="160" r="8" fill="#fdcb6e" opacity="0.5"/>
+
+  <!-- Burst effect (popped bubbles area) -->
+  <circle cx="190" cy="120" r="5" fill="#f39c12" opacity="0.7"/>
+  <circle cx="205" cy="112" r="4" fill="#f39c12" opacity="0.5"/>
+  <circle cx="198" cy="132" r="3" fill="#f39c12" opacity="0.4"/>
+  <circle cx="185" cy="130" r="3" fill="#f39c12" opacity="0.4"/>
+  <circle cx="212" cy="125" r="4" fill="#f39c12" opacity="0.5"/>
+
+  <!-- Shooter / launcher at bottom -->
+  <rect x="172" y="250" width="56" height="20" rx="4" fill="#2a3a5a"/>
+  <rect x="186" y="235" width="28" height="22" rx="4" fill="#3a4a7a"/>
+  <!-- Current bubble in launcher -->
+  <circle cx="200" cy="244" r="13" fill="#2ecc71" stroke="#27ae60" stroke-width="2"/>
+  <circle cx="200" cy="244" r="6" fill="#55efc4" opacity="0.5"/>
+  <!-- Aim line -->
+  <line x1="200" y1="231" x2="200" y2="185" stroke="white" stroke-width="1.5" stroke-dasharray="5,4" opacity="0.5"/>
+  <!-- Next bubble indicator -->
+  <circle cx="240" cy="268" r="11" fill="#3498db" stroke="#2980b9" stroke-width="1.5"/>
+  <text x="200" y="295" text-anchor="middle" fill="#888" font-family="Arial" font-size="11">NEXT</text>
+
+  <!-- Score -->
+  <rect x="10" y="10" width="100" height="28" rx="6" fill="#16213e" stroke="#3498db" stroke-width="1"/>
+  <text x="60" y="28" text-anchor="middle" fill="#3498db" font-family="monospace" font-size="13" font-weight="bold">4200 PTS</text>
+
+  <!-- Title -->
+  <text x="200" y="292" text-anchor="middle" fill="#e74c3c" font-family="Arial,sans-serif" font-size="18" font-weight="bold" letter-spacing="3">BUBBLE SHOOTER</text>
+</svg>

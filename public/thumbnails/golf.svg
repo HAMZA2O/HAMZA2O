@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <!-- Green course background -->
+  <rect width="400" height="300" fill="#2d5a1b"/>
+  <!-- Grass texture -->
+  <rect width="400" height="300" fill="url(#grassPattern)" opacity="0.4"/>
+  <defs>
+    <pattern id="grassPattern" x="0" y="0" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#2d5a1b"/>
+      <rect width="5" height="5" fill="#356b20" opacity="0.5"/>
+    </pattern>
+  </defs>
+
+  <!-- Course border/rough -->
+  <rect x="20" y="20" width="360" height="260" rx="16" fill="none" stroke="#1a3a0f" stroke-width="8"/>
+  <rect x="24" y="24" width="352" height="252" rx="14" fill="none" stroke="#4a7a30" stroke-width="2"/>
+
+  <!-- Fairway (lighter green path) -->
+  <path d="M200,260 Q200,220 160,200 Q130,185 140,150 Q150,120 200,100 Q230,85 240,60"
+        fill="none" stroke="#6aaa40" stroke-width="60" stroke-linecap="round" opacity="0.7"/>
+
+  <!-- Sand bunker -->
+  <ellipse cx="120" cy="170" rx="45" ry="25" fill="#e8d5a0" opacity="0.9"/>
+  <ellipse cx="120" cy="168" rx="42" ry="22" fill="#f0e0b0"/>
+  <!-- Sand texture lines -->
+  <path d="M95,165 Q110,158 130,165" fill="none" stroke="#d4c080" stroke-width="1.5"/>
+  <path d="M88,172 Q110,164 140,172" fill="none" stroke="#d4c080" stroke-width="1.5"/>
+
+  <!-- Water hazard -->
+  <ellipse cx="310" cy="160" rx="50" ry="30" fill="#1a6aa0" opacity="0.85"/>
+  <ellipse cx="310" cy="158" rx="47" ry="27" fill="#2080c0"/>
+  <!-- Water ripples -->
+  <path d="M285,155 Q300,148 315,155" fill="none" stroke="#4aa0e0" stroke-width="1.5"/>
+  <path d="M292,163 Q310,156 328,163" fill="none" stroke="#4aa0e0" stroke-width="1.5"/>
+
+  <!-- Golf hole -->
+  <circle cx="240" cy="62" r="18" fill="#1a3a0f"/>
+  <circle cx="240" cy="62" r="15" fill="#2a4a1a"/>
+  <!-- Hole cup -->
+  <ellipse cx="240" cy="68" rx="8" ry="4" fill="#0d1a0a"/>
+  <!-- Flag pole -->
+  <line x1="240" y1="68" x2="240" y2="25" stroke="#e0e0e0" stroke-width="3"/>
+  <!-- Flag -->
+  <polygon points="240,25 270,33 240,41" fill="#e74c3c"/>
+  <!-- Flag number -->
+  <text x="255" y="37" text-anchor="middle" fill="white" font-family="Arial" font-size="11" font-weight="bold">7</text>
+
+  <!-- Golf ball -->
+  <circle cx="196" cy="245" r="11" fill="white" stroke="#ddd" stroke-width="1"/>
+  <!-- Ball dimples -->
+  <circle cx="192" cy="243" r="1.5" fill="#ccc"/>
+  <circle cx="200" cy="241" r="1.5" fill="#ccc"/>
+  <circle cx="196" cy="249" r="1.5" fill="#ccc"/>
+  <circle cx="204" cy="246" r="1.5" fill="#ccc"/>
+  <circle cx="189" cy="249" r="1.5" fill="#ccc"/>
+
+  <!-- Ball trajectory arc (shot path) -->
+  <path d="M196,234 Q220,180 232,100 Q236,80 240,68"
+        fill="none" stroke="white" stroke-width="1.5" stroke-dasharray="6,4" opacity="0.5"/>
+
+  <!-- Golfer silhouette -->
+  <g transform="translate(160,230)">
+    <!-- Legs -->
+    <line x1="12" y1="28" x2="5" y2="50" stroke="#1a3a0f" stroke-width="3" stroke-linecap="round"/>
+    <line x1="12" y1="28" x2="19" y2="50" stroke="#1a3a0f" stroke-width="3" stroke-linecap="round"/>
+    <!-- Body -->
+    <line x1="12" y1="12" x2="12" y2="28" stroke="#1a3a0f" stroke-width="3" stroke-linecap="round"/>
+    <!-- Head -->
+    <circle cx="12" cy="8" r="7" fill="#1a3a0f"/>
+    <!-- Arms/swing -->
+    <line x1="12" y1="18" x2="-5" y2="10" stroke="#1a3a0f" stroke-width="3" stroke-linecap="round"/>
+    <line x1="-5" y1="10" x2="-12" y2="22" stroke="#1a3a0f" stroke-width="2" stroke-linecap="round"/>
+    <!-- Club -->
+    <line x1="-12" y1="22" x2="-18" y2="40" stroke="#1a3a0f" stroke-width="2" stroke-linecap="round"/>
+    <!-- Club head -->
+    <rect x="-22" y="38" width="10" height="5" rx="2" fill="#1a3a0f"/>
+  </g>
+
+  <!-- Score card / HUD -->
+  <rect x="20" y="20" width="110" height="55" rx="8" fill="#f5f0e0" stroke="#c8b560" stroke-width="2" opacity="0.95"/>
+  <text x="75" y="38" text-anchor="middle" fill="#333" font-family="Arial" font-size="12" font-weight="bold">HOLE 7</text>
+  <text x="75" y="52" text-anchor="middle" fill="#333" font-family="Arial" font-size="10">PAR 3</text>
+  <text x="75" y="67" text-anchor="middle" fill="#e74c3c" font-family="Arial" font-size="14" font-weight="bold">-2 EAGLE</text>
+
+  <!-- Stroke counter -->
+  <rect x="270" y="20" width="110" height="55" rx="8" fill="#f5f0e0" stroke="#c8b560" stroke-width="2" opacity="0.95"/>
+  <text x="325" y="38" text-anchor="middle" fill="#333" font-family="Arial" font-size="12" font-weight="bold">STROKES</text>
+  <text x="325" y="62" text-anchor="middle" fill="#2d5a1b" font-family="Arial" font-size="24" font-weight="bold">1</text>
+
+  <!-- Title -->
+  <text x="200" y="295" text-anchor="middle" fill="#f5f0e0" font-family="monospace" font-size="20" font-weight="bold" letter-spacing="4">MINI GOLF</text>
+</svg>

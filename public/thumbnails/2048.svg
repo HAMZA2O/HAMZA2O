@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <!-- Dark background -->
+  <rect width="400" height="300" fill="#1a1a2e"/>
+  <!-- Board background -->
+  <rect x="60" y="30" width="280" height="240" rx="12" fill="#16213e"/>
+  <!-- Grid cells (background) -->
+  <!-- Row 1 -->
+  <rect x="72" y="42" width="58" height="52" rx="6" fill="#0f3460"/>
+  <rect x="138" y="42" width="58" height="52" rx="6" fill="#0f3460"/>
+  <rect x="204" y="42" width="58" height="52" rx="6" fill="#0f3460"/>
+  <rect x="270" y="42" width="58" height="52" rx="6" fill="#0f3460"/>
+  <!-- Row 2 -->
+  <rect x="72" y="102" width="58" height="52" rx="6" fill="#0f3460"/>
+  <rect x="138" y="102" width="58" height="52" rx="6" fill="#0f3460"/>
+  <rect x="204" y="102" width="58" height="52" rx="6" fill="#0f3460"/>
+  <rect x="270" y="102" width="58" height="52" rx="6" fill="#0f3460"/>
+  <!-- Row 3 -->
+  <rect x="72" y="162" width="58" height="52" rx="6" fill="#0f3460"/>
+  <rect x="138" y="162" width="58" height="52" rx="6" fill="#0f3460"/>
+  <rect x="204" y="162" width="58" height="52" rx="6" fill="#0f3460"/>
+  <rect x="270" y="162" width="58" height="52" rx="6" fill="#0f3460"/>
+  <!-- Row 4 -->
+  <rect x="72" y="222" width="58" height="52" rx="6" fill="#0f3460"/>
+  <rect x="138" y="222" width="58" height="52" rx="6" fill="#0f3460"/>
+  <rect x="204" y="222" width="58" height="52" rx="6" fill="#0f3460"/>
+  <rect x="270" y="222" width="58" height="52" rx="6" fill="#0f3460"/>
+
+  <!-- Tile: 2 -->
+  <rect x="72" y="42" width="58" height="52" rx="6" fill="#eee4da"/>
+  <text x="101" y="76" text-anchor="middle" fill="#776e65" font-family="Arial,sans-serif" font-size="26" font-weight="bold">2</text>
+
+  <!-- Tile: 4 -->
+  <rect x="138" y="42" width="58" height="52" rx="6" fill="#ede0c8"/>
+  <text x="167" y="76" text-anchor="middle" fill="#776e65" font-family="Arial,sans-serif" font-size="26" font-weight="bold">4</text>
+
+  <!-- Tile: 8 -->
+  <rect x="204" y="42" width="58" height="52" rx="6" fill="#f2b179"/>
+  <text x="233" y="76" text-anchor="middle" fill="#f9f6f2" font-family="Arial,sans-serif" font-size="26" font-weight="bold">8</text>
+
+  <!-- Tile: 16 -->
+  <rect x="270" y="42" width="58" height="52" rx="6" fill="#f59563"/>
+  <text x="299" y="76" text-anchor="middle" fill="#f9f6f2" font-family="Arial,sans-serif" font-size="22" font-weight="bold">16</text>
+
+  <!-- Tile: 32 -->
+  <rect x="72" y="102" width="58" height="52" rx="6" fill="#f67c5f"/>
+  <text x="101" y="136" text-anchor="middle" fill="#f9f6f2" font-family="Arial,sans-serif" font-size="22" font-weight="bold">32</text>
+
+  <!-- Tile: 64 -->
+  <rect x="138" y="102" width="58" height="52" rx="6" fill="#f65e3b"/>
+  <text x="167" y="136" text-anchor="middle" fill="#f9f6f2" font-family="Arial,sans-serif" font-size="22" font-weight="bold">64</text>
+
+  <!-- Tile: 128 -->
+  <rect x="204" y="102" width="58" height="52" rx="6" fill="#edcf72"/>
+  <text x="233" y="136" text-anchor="middle" fill="#f9f6f2" font-family="Arial,sans-serif" font-size="18" font-weight="bold">128</text>
+
+  <!-- Tile: 256 -->
+  <rect x="270" y="102" width="58" height="52" rx="6" fill="#edcc61"/>
+  <text x="299" y="136" text-anchor="middle" fill="#f9f6f2" font-family="Arial,sans-serif" font-size="18" font-weight="bold">256</text>
+
+  <!-- Tile: 512 -->
+  <rect x="72" y="162" width="58" height="52" rx="6" fill="#edc850"/>
+  <text x="101" y="196" text-anchor="middle" fill="#f9f6f2" font-family="Arial,sans-serif" font-size="18" font-weight="bold">512</text>
+
+  <!-- Tile: 1024 -->
+  <rect x="138" y="162" width="58" height="52" rx="6" fill="#edc53f"/>
+  <text x="167" y="196" text-anchor="middle" fill="#f9f6f2" font-family="Arial,sans-serif" font-size="14" font-weight="bold">1024</text>
+
+  <!-- Tile: 2048 (golden) -->
+  <rect x="204" y="162" width="58" height="52" rx="6" fill="#edc22e"/>
+  <filter id="glow2048">
+    <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+    <feMerge><feMergeNode in="coloredBlur"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <rect x="204" y="162" width="58" height="52" rx="6" fill="#edc22e" filter="url(#glow2048)"/>
+  <text x="233" y="196" text-anchor="middle" fill="#f9f6f2" font-family="Arial,sans-serif" font-size="14" font-weight="bold">2048</text>
+
+  <!-- Empty tile -->
+  <rect x="270" y="162" width="58" height="52" rx="6" fill="#0f3460"/>
+
+  <!-- Row 4: empty tiles -->
+  <rect x="72" y="222" width="58" height="52" rx="6" fill="#0f3460"/>
+  <rect x="138" y="222" width="58" height="52" rx="6" fill="#0f3460"/>
+  <!-- Tile: 2 (new) -->
+  <rect x="204" y="222" width="58" height="52" rx="6" fill="#eee4da"/>
+  <text x="233" y="256" text-anchor="middle" fill="#776e65" font-family="Arial,sans-serif" font-size="26" font-weight="bold">2</text>
+  <rect x="270" y="222" width="58" height="52" rx="6" fill="#0f3460"/>
+
+  <!-- Title -->
+  <text x="200" y="290" text-anchor="middle" fill="#edc22e" font-family="Arial,sans-serif" font-size="22" font-weight="bold" letter-spacing="4">2048</text>
+</svg>

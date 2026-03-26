@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <!-- Dark background -->
+  <rect width="400" height="300" fill="#0d0d0d"/>
+  <!-- Maze walls (simplified) -->
+  <rect x="30" y="30" width="340" height="240" rx="8" fill="#000080" stroke="#0000cc" stroke-width="3"/>
+  <!-- Inner maze paths (dark areas) -->
+  <rect x="44" y="44" width="312" height="212" rx="4" fill="#00000a"/>
+
+  <!-- Maze walls blocks -->
+  <g fill="#0000cc">
+    <!-- Top row walls -->
+    <rect x="44" y="44" width="60" height="20" rx="2"/>
+    <rect x="124" y="44" width="40" height="20" rx="2"/>
+    <rect x="184" y="44" width="32" height="20" rx="2"/>
+    <rect x="236" y="44" width="40" height="20" rx="2"/>
+    <rect x="296" y="44" width="60" height="20" rx="2"/>
+    <!-- Left column -->
+    <rect x="44" y="44" width="20" height="212" rx="2"/>
+    <!-- Right column -->
+    <rect x="336" y="44" width="20" height="212" rx="2"/>
+    <!-- Bottom row -->
+    <rect x="44" y="236" width="60" height="20" rx="2"/>
+    <rect x="124" y="236" width="40" height="20" rx="2"/>
+    <rect x="184" y="236" width="32" height="20" rx="2"/>
+    <rect x="236" y="236" width="40" height="20" rx="2"/>
+    <rect x="296" y="236" width="60" height="20" rx="2"/>
+    <!-- Interior maze blocks -->
+    <rect x="84" y="84" width="40" height="16" rx="2"/>
+    <rect x="84" y="120" width="16" height="56" rx="2"/>
+    <rect x="124" y="84" width="16" height="36" rx="2"/>
+    <rect x="160" y="84" width="40" height="16" rx="2"/>
+    <rect x="220" y="64" width="16" height="56" rx="2"/>
+    <rect x="220" y="140" width="56" height="16" rx="2"/>
+    <rect x="260" y="84" width="40" height="16" rx="2"/>
+    <rect x="276" y="84" width="16" height="56" rx="2"/>
+    <rect x="84" y="160" width="56" height="16" rx="2"/>
+    <rect x="160" y="120" width="16" height="56" rx="2"/>
+    <rect x="160" y="196" width="56" height="16" rx="2"/>
+    <rect x="220" y="176" width="16" height="60" rx="2"/>
+    <rect x="236" y="196" width="60" height="16" rx="2"/>
+    <rect x="124" y="176" width="16" height="60" rx="2"/>
+  </g>
+
+  <!-- Pellets (dots) -->
+  <g fill="#ffccaa">
+    <circle cx="74" cy="74" r="3"/>
+    <circle cx="104" cy="74" r="3"/>
+    <circle cx="144" cy="74" r="3"/>
+    <circle cx="176" cy="74" r="3"/>
+    <circle cx="210" cy="74" r="3"/>
+    <circle cx="252" cy="74" r="3"/>
+    <circle cx="286" cy="74" r="3"/>
+    <circle cx="318" cy="74" r="3"/>
+    <circle cx="74" cy="104" r="3"/>
+    <circle cx="144" cy="104" r="3"/>
+    <circle cx="210" cy="104" r="3"/>
+    <circle cx="318" cy="104" r="3"/>
+    <circle cx="74" cy="150" r="3"/>
+    <circle cx="104" cy="150" r="3"/>
+    <circle cx="144" cy="150" r="3"/>
+    <circle cx="318" cy="150" r="3"/>
+    <circle cx="74" cy="190" r="3"/>
+    <circle cx="252" cy="190" r="3"/>
+    <circle cx="286" cy="190" r="3"/>
+    <circle cx="318" cy="190" r="3"/>
+    <circle cx="74" cy="220" r="3"/>
+    <circle cx="104" cy="220" r="3"/>
+    <circle cx="144" cy="220" r="3"/>
+    <circle cx="210" cy="220" r="3"/>
+    <circle cx="252" cy="220" r="3"/>
+    <circle cx="286" cy="220" r="3"/>
+    <circle cx="318" cy="220" r="3"/>
+  </g>
+  <!-- Power pellets (larger) -->
+  <circle cx="74" cy="74" r="7" fill="#ffccaa"/>
+  <circle cx="318" cy="74" r="7" fill="#ffccaa"/>
+  <circle cx="74" cy="220" r="7" fill="#ffccaa"/>
+  <circle cx="318" cy="220" r="7" fill="#ffccaa"/>
+
+  <!-- Ghosts -->
+  <!-- Red ghost (Blinky) -->
+  <g transform="translate(240,140)">
+    <path d="M0,20 Q0,0 20,0 Q40,0 40,20 L40,36 L33,30 L26,36 L20,30 L13,36 L6,30 L0,36 Z" fill="#ff0000"/>
+    <circle cx="13" cy="13" r="6" fill="white"/>
+    <circle cx="27" cy="13" r="6" fill="white"/>
+    <circle cx="15" cy="14" r="3.5" fill="#0000cc"/>
+    <circle cx="29" cy="14" r="3.5" fill="#0000cc"/>
+  </g>
+  <!-- Pink ghost (Pinky) -->
+  <g transform="translate(284,140)">
+    <path d="M0,20 Q0,0 20,0 Q40,0 40,20 L40,36 L33,30 L26,36 L20,30 L13,36 L6,30 L0,36 Z" fill="#ff69b4"/>
+    <circle cx="13" cy="13" r="6" fill="white"/>
+    <circle cx="27" cy="13" r="6" fill="white"/>
+    <circle cx="15" cy="14" r="3.5" fill="#0000cc"/>
+    <circle cx="29" cy="14" r="3.5" fill="#0000cc"/>
+  </g>
+
+  <!-- Pac-Man -->
+  <path d="M130,150 L150,150 A22,22 0 1,0 130,150 Z" fill="yellow" transform="rotate(-20,152,150)"/>
+
+  <!-- Score -->
+  <text x="200" y="22" text-anchor="middle" fill="white" font-family="monospace" font-size="14" font-weight="bold">SCORE: 2400</text>
+  <!-- Title -->
+  <text x="200" y="290" text-anchor="middle" fill="#ffff00" font-family="monospace" font-size="20" font-weight="bold" letter-spacing="3">PAC-MAN</text>
+</svg>

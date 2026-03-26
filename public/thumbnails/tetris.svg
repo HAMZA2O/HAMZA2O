@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <!-- Dark background -->
+  <rect width="400" height="300" fill="#1a1a2e"/>
+  <!-- Playing field -->
+  <rect x="140" y="0" width="120" height="300" fill="#16213e"/>
+  <!-- Grid lines -->
+  <line x1="140" y1="0" x2="140" y2="300" stroke="#0f3460" stroke-width="1"/>
+  <line x1="160" y1="0" x2="160" y2="300" stroke="#0f3460" stroke-width="1"/>
+  <line x1="180" y1="0" x2="180" y2="300" stroke="#0f3460" stroke-width="1"/>
+  <line x1="200" y1="0" x2="200" y2="300" stroke="#0f3460" stroke-width="1"/>
+  <line x1="220" y1="0" x2="220" y2="300" stroke="#0f3460" stroke-width="1"/>
+  <line x1="240" y1="0" x2="240" y2="300" stroke="#0f3460" stroke-width="1"/>
+  <line x1="140" y1="20" x2="260" y2="20" stroke="#0f3460" stroke-width="1"/>
+  <line x1="140" y1="40" x2="260" y2="40" stroke="#0f3460" stroke-width="1"/>
+  <line x1="140" y1="60" x2="260" y2="60" stroke="#0f3460" stroke-width="1"/>
+  <line x1="140" y1="80" x2="260" y2="80" stroke="#0f3460" stroke-width="1"/>
+  <line x1="140" y1="100" x2="260" y2="100" stroke="#0f3460" stroke-width="1"/>
+  <line x1="140" y1="120" x2="260" y2="120" stroke="#0f3460" stroke-width="1"/>
+  <line x1="140" y1="140" x2="260" y2="140" stroke="#0f3460" stroke-width="1"/>
+  <line x1="140" y1="160" x2="260" y2="160" stroke="#0f3460" stroke-width="1"/>
+  <line x1="140" y1="180" x2="260" y2="180" stroke="#0f3460" stroke-width="1"/>
+  <line x1="140" y1="200" x2="260" y2="200" stroke="#0f3460" stroke-width="1"/>
+  <line x1="140" y1="220" x2="260" y2="220" stroke="#0f3460" stroke-width="1"/>
+  <line x1="140" y1="240" x2="260" y2="240" stroke="#0f3460" stroke-width="1"/>
+  <line x1="140" y1="260" x2="260" y2="260" stroke="#0f3460" stroke-width="1"/>
+  <line x1="140" y1="280" x2="260" y2="280" stroke="#0f3460" stroke-width="1"/>
+
+  <!-- Bottom filled rows (bright completed lines) -->
+  <rect x="140" y="260" width="120" height="20" fill="#00b4d8" opacity="0.3"/>
+  <rect x="140" y="280" width="120" height="20" fill="#00b4d8" opacity="0.3"/>
+
+  <!-- I-piece (cyan) at bottom -->
+  <rect x="140" y="280" width="20" height="20" rx="2" fill="#00b4d8" stroke="#0077b6" stroke-width="1"/>
+  <rect x="160" y="280" width="20" height="20" rx="2" fill="#00b4d8" stroke="#0077b6" stroke-width="1"/>
+  <rect x="180" y="280" width="20" height="20" rx="2" fill="#00b4d8" stroke="#0077b6" stroke-width="1"/>
+  <rect x="200" y="280" width="20" height="20" rx="2" fill="#00b4d8" stroke="#0077b6" stroke-width="1"/>
+
+  <!-- S-piece (green) row 2 from bottom -->
+  <rect x="140" y="260" width="20" height="20" rx="2" fill="#06d6a0" stroke="#028a60" stroke-width="1"/>
+  <rect x="160" y="260" width="20" height="20" rx="2" fill="#06d6a0" stroke="#028a60" stroke-width="1"/>
+  <rect x="180" y="260" width="20" height="20" rx="2" fill="#ff6b6b" stroke="#cc0000" stroke-width="1"/>
+  <rect x="200" y="260" width="20" height="20" rx="2" fill="#ff6b6b" stroke="#cc0000" stroke-width="1"/>
+  <rect x="220" y="260" width="20" height="20" rx="2" fill="#ffd60a" stroke="#c9a900" stroke-width="1"/>
+  <rect x="240" y="260" width="20" height="20" rx="2" fill="#ffd60a" stroke="#c9a900" stroke-width="1"/>
+
+  <!-- L-piece (orange) stacked -->
+  <rect x="140" y="220" width="20" height="20" rx="2" fill="#ff9f1c" stroke="#cc7a00" stroke-width="1"/>
+  <rect x="140" y="240" width="20" height="20" rx="2" fill="#ff9f1c" stroke="#cc7a00" stroke-width="1"/>
+  <rect x="160" y="240" width="20" height="20" rx="2" fill="#ff9f1c" stroke="#cc7a00" stroke-width="1"/>
+  <rect x="220" y="240" width="20" height="20" rx="2" fill="#9b5de5" stroke="#6a00cc" stroke-width="1"/>
+  <rect x="240" y="240" width="20" height="20" rx="2" fill="#9b5de5" stroke="#6a00cc" stroke-width="1"/>
+  <rect x="240" y="220" width="20" height="20" rx="2" fill="#9b5de5" stroke="#6a00cc" stroke-width="1"/>
+
+  <!-- T-piece (purple) falling from top -->
+  <rect x="160" y="60" width="20" height="20" rx="2" fill="#f72585" stroke="#b5006b" stroke-width="1"/>
+  <rect x="180" y="60" width="20" height="20" rx="2" fill="#f72585" stroke="#b5006b" stroke-width="1"/>
+  <rect x="200" y="60" width="20" height="20" rx="2" fill="#f72585" stroke="#b5006b" stroke-width="1"/>
+  <rect x="180" y="40" width="20" height="20" rx="2" fill="#f72585" stroke="#b5006b" stroke-width="1"/>
+
+  <!-- O-piece (yellow) on side -->
+  <rect x="160" y="120" width="20" height="20" rx="2" fill="#ffd60a" stroke="#c9a900" stroke-width="1"/>
+  <rect x="180" y="120" width="20" height="20" rx="2" fill="#ffd60a" stroke="#c9a900" stroke-width="1"/>
+  <rect x="160" y="140" width="20" height="20" rx="2" fill="#ffd60a" stroke="#c9a900" stroke-width="1"/>
+  <rect x="180" y="140" width="20" height="20" rx="2" fill="#ffd60a" stroke="#c9a900" stroke-width="1"/>
+
+  <!-- Score panel -->
+  <rect x="10" y="20" width="110" height="80" rx="8" fill="#16213e" stroke="#0f3460" stroke-width="1.5"/>
+  <text x="65" y="44" text-anchor="middle" fill="#aaaaaa" font-family="monospace" font-size="11">SCORE</text>
+  <text x="65" y="64" text-anchor="middle" fill="#f72585" font-family="monospace" font-size="18" font-weight="bold">8520</text>
+  <text x="65" y="84" text-anchor="middle" fill="#aaaaaa" font-family="monospace" font-size="11">LEVEL 4</text>
+
+  <!-- Next piece panel -->
+  <rect x="280" y="20" width="110" height="100" rx="8" fill="#16213e" stroke="#0f3460" stroke-width="1.5"/>
+  <text x="335" y="44" text-anchor="middle" fill="#aaaaaa" font-family="monospace" font-size="11">NEXT</text>
+  <!-- Next I-piece preview -->
+  <rect x="295" y="60" width="16" height="16" rx="2" fill="#00b4d8"/>
+  <rect x="313" y="60" width="16" height="16" rx="2" fill="#00b4d8"/>
+  <rect x="331" y="60" width="16" height="16" rx="2" fill="#00b4d8"/>
+  <rect x="349" y="60" width="16" height="16" rx="2" fill="#00b4d8"/>
+
+  <!-- Title -->
+  <text x="200" y="290" text-anchor="middle" fill="#f72585" font-family="monospace" font-size="20" font-weight="bold" letter-spacing="3">TETRIS</text>
+</svg>

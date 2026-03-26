@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <!-- Dark background -->
+  <rect width="400" height="300" fill="#0d1117"/>
+  <!-- Subtle grid/space feel -->
+  <circle cx="200" cy="150" r="140" fill="none" stroke="#1a2332" stroke-width="1" opacity="0.5"/>
+  <circle cx="200" cy="150" r="100" fill="none" stroke="#1a2332" stroke-width="1" opacity="0.5"/>
+  <circle cx="200" cy="150" r="60" fill="none" stroke="#1a2332" stroke-width="1" opacity="0.5"/>
+
+  <!-- Small cells (food/background dots) -->
+  <circle cx="80" cy="50" r="4" fill="#4a90d9" opacity="0.3"/>
+  <circle cx="320" cy="80" r="3" fill="#e74c3c" opacity="0.3"/>
+  <circle cx="50" cy="200" r="3" fill="#f39c12" opacity="0.3"/>
+  <circle cx="350" cy="240" r="4" fill="#2ecc71" opacity="0.3"/>
+  <circle cx="300" cy="30" r="2" fill="#9b59b6" opacity="0.3"/>
+  <circle cx="60" cy="270" r="3" fill="#1abc9c" opacity="0.3"/>
+  <circle cx="370" cy="150" r="5" fill="#e74c3c" opacity="0.2"/>
+
+  <!-- Large cell (player - biggest, blue) -->
+  <circle cx="200" cy="150" r="60" fill="#3498db" opacity="0.9"/>
+  <circle cx="200" cy="150" r="60" fill="none" stroke="#2980b9" stroke-width="3"/>
+  <!-- Player cell shine -->
+  <circle cx="182" cy="132" r="18" fill="white" opacity="0.2"/>
+  <!-- Player name -->
+  <text x="200" y="155" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="14" font-weight="bold">YOU</text>
+  <text x="200" y="170" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">1842</text>
+
+  <!-- Medium cell (enemy - red) -->
+  <circle cx="330" cy="180" r="40" fill="#e74c3c" opacity="0.85"/>
+  <circle cx="330" cy="180" r="40" fill="none" stroke="#c0392b" stroke-width="2"/>
+  <circle cx="316" cy="166" r="12" fill="white" opacity="0.2"/>
+  <text x="330" y="184" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="11" font-weight="bold">Bob</text>
+  <text x="330" y="197" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="9">943</text>
+
+  <!-- Medium cell (green) -->
+  <circle cx="90" cy="100" r="32" fill="#2ecc71" opacity="0.85"/>
+  <circle cx="90" cy="100" r="32" fill="none" stroke="#27ae60" stroke-width="2"/>
+  <circle cx="79" cy="89" r="10" fill="white" opacity="0.2"/>
+  <text x="90" y="104" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10" font-weight="bold">Alice</text>
+  <text x="90" y="115" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="8">612</text>
+
+  <!-- Small cell (purple) -->
+  <circle cx="300" cy="70" r="20" fill="#9b59b6" opacity="0.85"/>
+  <circle cx="300" cy="70" r="20" fill="none" stroke="#8e44ad" stroke-width="1.5"/>
+  <text x="300" y="74" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="8" font-weight="bold">Eve</text>
+
+  <!-- Small cell (orange) -->
+  <circle cx="110" cy="230" r="18" fill="#f39c12" opacity="0.85"/>
+  <circle cx="110" cy="230" r="18" fill="none" stroke="#e67e22" stroke-width="1.5"/>
+  <text x="110" y="234" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="8" font-weight="bold">Tom</text>
+
+  <!-- Tiny cells (food dots being eaten) -->
+  <circle cx="240" cy="140" r="6" fill="#f1c40f"/>
+  <circle cx="260" cy="155" r="5" fill="#1abc9c"/>
+  <circle cx="250" cy="170" r="7" fill="#e74c3c"/>
+  <circle cx="230" cy="175" r="5" fill="#9b59b6"/>
+  <circle cx="170" cy="135" r="6" fill="#f39c12"/>
+  <circle cx="155" cy="150" r="4" fill="#3498db"/>
+
+  <!-- Leaderboard panel -->
+  <rect x="10" y="10" width="120" height="90" rx="6" fill="#1a2332" opacity="0.9" stroke="#2a3a52" stroke-width="1"/>
+  <text x="70" y="28" text-anchor="middle" fill="#aaaaaa" font-family="monospace" font-size="10">LEADERBOARD</text>
+  <text x="18" y="44" fill="#f1c40f" font-family="monospace" font-size="10">1. YOU  1842</text>
+  <text x="18" y="58" fill="#e74c3c" font-family="monospace" font-size="10">2. Bob   943</text>
+  <text x="18" y="72" fill="#2ecc71" font-family="monospace" font-size="10">3. Alice  612</text>
+  <text x="18" y="86" fill="#9b59b6" font-family="monospace" font-size="10">4. Eve   380</text>
+
+  <!-- Title -->
+  <text x="200" y="290" text-anchor="middle" fill="#3498db" font-family="Arial,sans-serif" font-size="20" font-weight="bold" letter-spacing="3">AGAR.IO</text>
+</svg>

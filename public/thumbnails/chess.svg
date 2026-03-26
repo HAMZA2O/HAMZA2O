@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <!-- Dark background -->
+  <rect width="400" height="300" fill="#1a1a2e"/>
+  <!-- Chess board -->
+  <rect x="80" y="30" width="240" height="240" rx="4" fill="#b58863"/>
+  <!-- Light squares -->
+  <rect x="80" y="30" width="30" height="30" fill="#f0d9b5"/>
+  <rect x="140" y="30" width="30" height="30" fill="#f0d9b5"/>
+  <rect x="200" y="30" width="30" height="30" fill="#f0d9b5"/>
+  <rect x="260" y="30" width="30" height="30" fill="#f0d9b5"/>
+  <rect x="110" y="60" width="30" height="30" fill="#f0d9b5"/>
+  <rect x="170" y="60" width="30" height="30" fill="#f0d9b5"/>
+  <rect x="230" y="60" width="30" height="30" fill="#f0d9b5"/>
+  <rect x="290" y="60" width="30" height="30" fill="#f0d9b5"/>
+  <rect x="80" y="90" width="30" height="30" fill="#f0d9b5"/>
+  <rect x="140" y="90" width="30" height="30" fill="#f0d9b5"/>
+  <rect x="200" y="90" width="30" height="30" fill="#f0d9b5"/>
+  <rect x="260" y="90" width="30" height="30" fill="#f0d9b5"/>
+  <rect x="110" y="120" width="30" height="30" fill="#f0d9b5"/>
+  <rect x="170" y="120" width="30" height="30" fill="#f0d9b5"/>
+  <rect x="230" y="120" width="30" height="30" fill="#f0d9b5"/>
+  <rect x="290" y="120" width="30" height="30" fill="#f0d9b5"/>
+  <rect x="80" y="150" width="30" height="30" fill="#f0d9b5"/>
+  <rect x="140" y="150" width="30" height="30" fill="#f0d9b5"/>
+  <rect x="200" y="150" width="30" height="30" fill="#f0d9b5"/>
+  <rect x="260" y="150" width="30" height="30" fill="#f0d9b5"/>
+  <rect x="110" y="180" width="30" height="30" fill="#f0d9b5"/>
+  <rect x="170" y="180" width="30" height="30" fill="#f0d9b5"/>
+  <rect x="230" y="180" width="30" height="30" fill="#f0d9b5"/>
+  <rect x="290" y="180" width="30" height="30" fill="#f0d9b5"/>
+  <rect x="80" y="210" width="30" height="30" fill="#f0d9b5"/>
+  <rect x="140" y="210" width="30" height="30" fill="#f0d9b5"/>
+  <rect x="200" y="210" width="30" height="30" fill="#f0d9b5"/>
+  <rect x="260" y="210" width="30" height="30" fill="#f0d9b5"/>
+  <rect x="110" y="240" width="30" height="30" fill="#f0d9b5"/>
+  <rect x="170" y="240" width="30" height="30" fill="#f0d9b5"/>
+  <rect x="230" y="240" width="30" height="30" fill="#f0d9b5"/>
+  <rect x="290" y="240" width="30" height="30" fill="#f0d9b5"/>
+
+  <!-- White King on e1 square (200, 240) -->
+  <g transform="translate(200,240)">
+    <!-- Base -->
+    <rect x="4" y="24" width="22" height="5" rx="2" fill="#f0d9b5" stroke="#999" stroke-width="0.5"/>
+    <!-- Body -->
+    <rect x="8" y="12" width="14" height="14" rx="2" fill="#f0d9b5" stroke="#999" stroke-width="0.5"/>
+    <!-- Neck -->
+    <rect x="11" y="8" width="8" height="6" rx="1" fill="#f0d9b5" stroke="#999" stroke-width="0.5"/>
+    <!-- Cross top -->
+    <rect x="13" y="0" width="4" height="10" rx="1" fill="#f0d9b5" stroke="#999" stroke-width="0.5"/>
+    <rect x="9" y="3" width="12" height="4" rx="1" fill="#f0d9b5" stroke="#999" stroke-width="0.5"/>
+  </g>
+
+  <!-- Black King on e8 square (200, 30) -->
+  <g transform="translate(200,30)">
+    <rect x="4" y="24" width="22" height="5" rx="2" fill="#222" stroke="#666" stroke-width="0.5"/>
+    <rect x="8" y="12" width="14" height="14" rx="2" fill="#222" stroke="#666" stroke-width="0.5"/>
+    <rect x="11" y="8" width="8" height="6" rx="1" fill="#222" stroke="#666" stroke-width="0.5"/>
+    <rect x="13" y="0" width="4" height="10" rx="1" fill="#222" stroke="#666" stroke-width="0.5"/>
+    <rect x="9" y="3" width="12" height="4" rx="1" fill="#222" stroke="#666" stroke-width="0.5"/>
+  </g>
+
+  <!-- White Queen on d1 (170, 240) -->
+  <g transform="translate(170,240)">
+    <rect x="4" y="24" width="22" height="5" rx="2" fill="#f0d9b5" stroke="#999" stroke-width="0.5"/>
+    <path d="M15,2 L10,12 L5,8 L8,20 L22,20 L25,8 L20,12 Z" fill="#f0d9b5" stroke="#999" stroke-width="0.5"/>
+    <circle cx="15" cy="2" r="2.5" fill="#f0d9b5" stroke="#999" stroke-width="0.5"/>
+    <circle cx="8" cy="8" r="2" fill="#f0d9b5" stroke="#999" stroke-width="0.5"/>
+    <circle cx="22" cy="8" r="2" fill="#f0d9b5" stroke="#999" stroke-width="0.5"/>
+  </g>
+
+  <!-- Black Rook (110, 30) -->
+  <g transform="translate(110,30)">
+    <rect x="4" y="22" width="22" height="7" rx="1" fill="#222" stroke="#666" stroke-width="0.5"/>
+    <rect x="7" y="8" width="16" height="16" rx="1" fill="#222" stroke="#666" stroke-width="0.5"/>
+    <rect x="5" y="4" width="6" height="8" rx="1" fill="#222" stroke="#666" stroke-width="0.5"/>
+    <rect x="12" y="4" width="6" height="8" rx="1" fill="#222" stroke="#666" stroke-width="0.5"/>
+    <rect x="19" y="4" width="6" height="8" rx="1" fill="#222" stroke="#666" stroke-width="0.5"/>
+  </g>
+
+  <!-- Board border -->
+  <rect x="80" y="30" width="240" height="240" rx="4" fill="none" stroke="#8b5e3c" stroke-width="3"/>
+
+  <!-- Coordinate labels -->
+  <text x="92" y="28" fill="#f0d9b5" font-family="monospace" font-size="9">a</text>
+  <text x="122" y="28" fill="#f0d9b5" font-family="monospace" font-size="9">b</text>
+  <text x="152" y="28" fill="#f0d9b5" font-family="monospace" font-size="9">c</text>
+  <text x="182" y="28" fill="#f0d9b5" font-family="monospace" font-size="9">d</text>
+  <text x="212" y="28" fill="#f0d9b5" font-family="monospace" font-size="9">e</text>
+
+  <!-- Title -->
+  <text x="200" y="290" text-anchor="middle" fill="#f0d9b5" font-family="monospace" font-size="20" font-weight="bold" letter-spacing="3">CHESS</text>
+</svg>

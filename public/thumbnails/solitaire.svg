@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <!-- Green felt background -->
+  <rect width="400" height="300" fill="#1b5e20"/>
+  <!-- Felt texture overlay -->
+  <rect width="400" height="300" fill="url(#felt)" opacity="0.3"/>
+  <defs>
+    <pattern id="felt" x="0" y="0" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="4" fill="#1b5e20"/>
+      <rect width="2" height="2" fill="#2e7d32" opacity="0.4"/>
+    </pattern>
+  </defs>
+  <!-- Table edge -->
+  <rect x="10" y="10" width="380" height="280" rx="20" fill="none" stroke="#4e342e" stroke-width="8"/>
+  <rect x="14" y="14" width="372" height="272" rx="18" fill="none" stroke="#6d4c41" stroke-width="3"/>
+
+  <!-- Stock pile (face-down card) -->
+  <rect x="30" y="35" width="55" height="75" rx="6" fill="#1565c0" stroke="#0d47a1" stroke-width="2"/>
+  <!-- Card back pattern -->
+  <rect x="34" y="39" width="47" height="67" rx="4" fill="#1976d2"/>
+  <path d="M34,39 L81,106 M81,39 L34,106" stroke="#0d47a1" stroke-width="1" opacity="0.5"/>
+  <rect x="36" y="41" width="43" height="63" rx="3" fill="none" stroke="#0d47a1" stroke-width="1" opacity="0.7"/>
+
+  <!-- Waste pile: Ace of Hearts -->
+  <rect x="100" y="35" width="55" height="75" rx="6" fill="white" stroke="#ddd" stroke-width="1.5"/>
+  <text x="107" y="55" fill="#e53935" font-family="Arial" font-size="16" font-weight="bold">A</text>
+  <text x="107" y="70" fill="#e53935" font-family="Arial" font-size="14">♥</text>
+  <text x="148" y="104" fill="#e53935" font-family="Arial" font-size="16" font-weight="bold" transform="rotate(180,148,104)">A</text>
+
+  <!-- Foundation piles (4) -->
+  <!-- Foundation 1: empty -->
+  <rect x="185" y="35" width="55" height="75" rx="6" fill="none" stroke="#2e7d32" stroke-width="2" stroke-dasharray="4,3"/>
+  <text x="212" y="80" text-anchor="middle" fill="#2e7d32" font-family="Arial" font-size="24">♠</text>
+  <!-- Foundation 2: King of Spades -->
+  <rect x="250" y="35" width="55" height="75" rx="6" fill="white" stroke="#ddd" stroke-width="1.5"/>
+  <text x="257" y="55" fill="#1a1a2e" font-family="Arial" font-size="16" font-weight="bold">K</text>
+  <text x="257" y="70" fill="#1a1a2e" font-family="Arial" font-size="14">♠</text>
+  <!-- Foundation 3: Queen of Hearts -->
+  <rect x="315" y="35" width="55" height="75" rx="6" fill="white" stroke="#ddd" stroke-width="1.5"/>
+  <text x="322" y="55" fill="#e53935" font-family="Arial" font-size="16" font-weight="bold">Q</text>
+  <text x="322" y="70" fill="#e53935" font-family="Arial" font-size="14">♥</text>
+
+  <!-- Tableau columns -->
+  <!-- Column 1: 5 of Diamonds -->
+  <rect x="30" y="130" width="55" height="75" rx="6" fill="white" stroke="#ddd" stroke-width="1.5"/>
+  <text x="37" y="150" fill="#e53935" font-family="Arial" font-size="15" font-weight="bold">5</text>
+  <text x="37" y="165" fill="#e53935" font-family="Arial" font-size="13">♦</text>
+
+  <!-- Column 2: stack of cards -->
+  <!-- Face-down -->
+  <rect x="100" y="130" width="55" height="20" rx="3" fill="#1565c0"/>
+  <rect x="100" y="147" width="55" height="20" rx="3" fill="#1565c0"/>
+  <!-- Face-up: Jack of Clubs -->
+  <rect x="100" y="164" width="55" height="75" rx="6" fill="white" stroke="#ddd" stroke-width="1.5"/>
+  <text x="107" y="184" fill="#1a1a2e" font-family="Arial" font-size="15" font-weight="bold">J</text>
+  <text x="107" y="199" fill="#1a1a2e" font-family="Arial" font-size="13">♣</text>
+
+  <!-- Column 3: stack -->
+  <rect x="170" y="130" width="55" height="20" rx="3" fill="#1565c0"/>
+  <rect x="170" y="147" width="55" height="20" rx="3" fill="#1565c0"/>
+  <rect x="170" y="164" width="55" height="20" rx="3" fill="#1565c0"/>
+  <!-- Face-up: 7 of Hearts -->
+  <rect x="170" y="181" width="55" height="75" rx="6" fill="white" stroke="#ddd" stroke-width="1.5"/>
+  <text x="177" y="201" fill="#e53935" font-family="Arial" font-size="15" font-weight="bold">7</text>
+  <text x="177" y="216" fill="#e53935" font-family="Arial" font-size="13">♥</text>
+
+  <!-- Column 4: 10 of Spades on 5 of Diamonds - face-up stacked -->
+  <rect x="240" y="130" width="55" height="75" rx="6" fill="white" stroke="#ddd" stroke-width="1.5"/>
+  <text x="247" y="150" fill="#1a1a2e" font-family="Arial" font-size="15" font-weight="bold">10</text>
+  <text x="247" y="165" fill="#1a1a2e" font-family="Arial" font-size="13">♠</text>
+  <!-- 9 of Hearts on top -->
+  <rect x="240" y="155" width="55" height="75" rx="6" fill="white" stroke="#ddd" stroke-width="1.5"/>
+  <text x="247" y="175" fill="#e53935" font-family="Arial" font-size="15" font-weight="bold">9</text>
+  <text x="247" y="190" fill="#e53935" font-family="Arial" font-size="13">♥</text>
+  <!-- 8 of Clubs on top -->
+  <rect x="240" y="180" width="55" height="75" rx="6" fill="white" stroke="#ddd" stroke-width="1.5"/>
+  <text x="247" y="200" fill="#1a1a2e" font-family="Arial" font-size="15" font-weight="bold">8</text>
+  <text x="247" y="215" fill="#1a1a2e" font-family="Arial" font-size="13">♣</text>
+
+  <!-- Column 5: 2 of Diamonds -->
+  <rect x="315" y="130" width="55" height="75" rx="6" fill="white" stroke="#ddd" stroke-width="1.5"/>
+  <text x="322" y="150" fill="#e53935" font-family="Arial" font-size="15" font-weight="bold">2</text>
+  <text x="322" y="165" fill="#e53935" font-family="Arial" font-size="13">♦</text>
+
+  <!-- Title -->
+  <text x="200" y="293" text-anchor="middle" fill="#a5d6a7" font-family="monospace" font-size="18" font-weight="bold" letter-spacing="3">SOLITAIRE</text>
+</svg>

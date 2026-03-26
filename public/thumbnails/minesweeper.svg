@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <!-- Dark background -->
+  <rect width="400" height="300" fill="#1a1a2e"/>
+  <!-- Board background -->
+  <rect x="40" y="25" width="320" height="250" rx="8" fill="#16213e"/>
+
+  <!-- Grid cells: 9x7 grid, cell size ~34x34 -->
+  <!-- Row 0 (y=30) -->
+  <rect x="44" y="29" width="33" height="33" rx="3" fill="#c8d6e5" stroke="#a0b4c8" stroke-width="1"/>
+  <rect x="79" y="29" width="33" height="33" rx="3" fill="#c8d6e5" stroke="#a0b4c8" stroke-width="1"/>
+  <rect x="114" y="29" width="33" height="33" rx="3" fill="#c8d6e5" stroke="#a0b4c8" stroke-width="1"/>
+  <!-- Mine cell -->
+  <rect x="149" y="29" width="33" height="33" rx="3" fill="#e74c3c" stroke="#c0392b" stroke-width="1"/>
+  <text x="165" y="52" text-anchor="middle" fill="white" font-family="Arial" font-size="18" font-weight="bold">💣</text>
+  <rect x="184" y="29" width="33" height="33" rx="3" fill="#c8d6e5" stroke="#a0b4c8" stroke-width="1"/>
+  <rect x="219" y="29" width="33" height="33" rx="3" fill="#c8d6e5" stroke="#a0b4c8" stroke-width="1"/>
+  <!-- Flagged -->
+  <rect x="254" y="29" width="33" height="33" rx="3" fill="#dfe6ed" stroke="#a0b4c8" stroke-width="1"/>
+  <text x="270" y="52" text-anchor="middle" fill="#e74c3c" font-family="Arial" font-size="18">🚩</text>
+  <rect x="289" y="29" width="33" height="33" rx="3" fill="#c8d6e5" stroke="#a0b4c8" stroke-width="1"/>
+  <rect x="324" y="29" width="33" height="33" rx="3" fill="#dfe6ed" stroke="#a0b4c8" stroke-width="1"/>
+
+  <!-- Row 1 (y=64) -->
+  <rect x="44" y="64" width="33" height="33" rx="3" fill="#dfe6ed" stroke="#a0b4c8" stroke-width="1"/>
+  <!-- Numbered revealed cell: 1 -->
+  <rect x="79" y="64" width="33" height="33" rx="3" fill="#eaf0f6" stroke="#a0b4c8" stroke-width="1"/>
+  <text x="95" y="87" text-anchor="middle" fill="#2980b9" font-family="Arial" font-size="20" font-weight="bold">1</text>
+  <!-- Numbered: 2 -->
+  <rect x="114" y="64" width="33" height="33" rx="3" fill="#eaf0f6" stroke="#a0b4c8" stroke-width="1"/>
+  <text x="130" y="87" text-anchor="middle" fill="#27ae60" font-family="Arial" font-size="20" font-weight="bold">2</text>
+  <!-- Numbered: 3 -->
+  <rect x="149" y="64" width="33" height="33" rx="3" fill="#eaf0f6" stroke="#a0b4c8" stroke-width="1"/>
+  <text x="165" y="87" text-anchor="middle" fill="#e74c3c" font-family="Arial" font-size="20" font-weight="bold">3</text>
+  <!-- Numbered: 2 -->
+  <rect x="184" y="64" width="33" height="33" rx="3" fill="#eaf0f6" stroke="#a0b4c8" stroke-width="1"/>
+  <text x="200" y="87" text-anchor="middle" fill="#27ae60" font-family="Arial" font-size="20" font-weight="bold">2</text>
+  <!-- Numbered: 1 -->
+  <rect x="219" y="64" width="33" height="33" rx="3" fill="#eaf0f6" stroke="#a0b4c8" stroke-width="1"/>
+  <text x="235" y="87" text-anchor="middle" fill="#2980b9" font-family="Arial" font-size="20" font-weight="bold">1</text>
+  <rect x="254" y="64" width="33" height="33" rx="3" fill="#dfe6ed" stroke="#a0b4c8" stroke-width="1"/>
+  <rect x="289" y="64" width="33" height="33" rx="3" fill="#dfe6ed" stroke="#a0b4c8" stroke-width="1"/>
+  <rect x="324" y="64" width="33" height="33" rx="3" fill="#dfe6ed" stroke="#a0b4c8" stroke-width="1"/>
+
+  <!-- Row 2 (y=99) -->
+  <rect x="44" y="99" width="33" height="33" rx="3" fill="#dfe6ed" stroke="#a0b4c8" stroke-width="1"/>
+  <!-- Empty (0) - revealed open area -->
+  <rect x="79" y="99" width="33" height="33" rx="3" fill="#eaf0f6" stroke="#a0b4c8" stroke-width="1"/>
+  <rect x="114" y="99" width="33" height="33" rx="3" fill="#eaf0f6" stroke="#a0b4c8" stroke-width="1"/>
+  <text x="130" y="122" text-anchor="middle" fill="#27ae60" font-family="Arial" font-size="20" font-weight="bold">2</text>
+  <rect x="149" y="99" width="33" height="33" rx="3" fill="#c8d6e5" stroke="#a0b4c8" stroke-width="1"/>
+  <rect x="184" y="99" width="33" height="33" rx="3" fill="#eaf0f6" stroke="#a0b4c8" stroke-width="1"/>
+  <text x="200" y="122" text-anchor="middle" fill="#2980b9" font-family="Arial" font-size="20" font-weight="bold">1</text>
+  <rect x="219" y="99" width="33" height="33" rx="3" fill="#eaf0f6" stroke="#a0b4c8" stroke-width="1"/>
+  <text x="235" y="122" text-anchor="middle" fill="#2980b9" font-family="Arial" font-size="20" font-weight="bold">1</text>
+  <rect x="254" y="99" width="33" height="33" rx="3" fill="#eaf0f6" stroke="#a0b4c8" stroke-width="1"/>
+  <text x="270" y="122" text-anchor="middle" fill="#27ae60" font-family="Arial" font-size="20" font-weight="bold">2</text>
+  <rect x="289" y="99" width="33" height="33" rx="3" fill="#c8d6e5" stroke="#a0b4c8" stroke-width="1"/>
+  <rect x="324" y="99" width="33" height="33" rx="3" fill="#dfe6ed" stroke="#a0b4c8" stroke-width="1"/>
+
+  <!-- Row 3 (y=134) -->
+  <rect x="44" y="134" width="33" height="33" rx="3" fill="#dfe6ed" stroke="#a0b4c8" stroke-width="1"/>
+  <rect x="79" y="134" width="33" height="33" rx="3" fill="#dfe6ed" stroke="#a0b4c8" stroke-width="1"/>
+  <rect x="114" y="134" width="33" height="33" rx="3" fill="#c8d6e5" stroke="#a0b4c8" stroke-width="1"/>
+  <!-- Mine -->
+  <rect x="149" y="134" width="33" height="33" rx="3" fill="#e74c3c" stroke="#c0392b" stroke-width="1"/>
+  <text x="165" y="157" text-anchor="middle" fill="white" font-family="Arial" font-size="18">💣</text>
+  <rect x="184" y="134" width="33" height="33" rx="3" fill="#c8d6e5" stroke="#a0b4c8" stroke-width="1"/>
+  <rect x="219" y="134" width="33" height="33" rx="3" fill="#eaf0f6" stroke="#a0b4c8" stroke-width="1"/>
+  <text x="235" y="157" text-anchor="middle" fill="#e74c3c" font-family="Arial" font-size="20" font-weight="bold">3</text>
+  <rect x="254" y="134" width="33" height="33" rx="3" fill="#c8d6e5" stroke="#a0b4c8" stroke-width="1"/>
+  <rect x="289" y="134" width="33" height="33" rx="3" fill="#dfe6ed" stroke="#a0b4c8" stroke-width="1"/>
+  <rect x="324" y="134" width="33" height="33" rx="3" fill="#dfe6ed" stroke="#a0b4c8" stroke-width="1"/>
+
+  <!-- Rows 4-6 (y=169, 204, 239) - mostly unrevealed -->
+  <rect x="44" y="169" width="33" height="33" rx="3" fill="#dfe6ed" stroke="#a0b4c8" stroke-width="1"/>
+  <rect x="79" y="169" width="33" height="33" rx="3" fill="#dfe6ed" stroke="#a0b4c8" stroke-width="1"/>
+  <rect x="114" y="169" width="33" height="33" rx="3" fill="#dfe6ed" stroke="#a0b4c8" stroke-width="1"/>
+  <rect x="149" y="169" width="33" height="33" rx="3" fill="#c8d6e5" stroke="#a0b4c8" stroke-width="1"/>
+  <rect x="184" y="169" width="33" height="33" rx="3" fill="#c8d6e5" stroke="#a0b4c8" stroke-width="1"/>
+  <rect x="219" y="169" width="33" height="33" rx="3" fill="#dfe6ed" stroke="#a0b4c8" stroke-width="1"/>
+  <rect x="254" y="169" width="33" height="33" rx="3" fill="#dfe6ed" stroke="#a0b4c8" stroke-width="1"/>
+  <rect x="289" y="169" width="33" height="33" rx="3" fill="#dfe6ed" stroke="#a0b4c8" stroke-width="1"/>
+  <rect x="324" y="169" width="33" height="33" rx="3" fill="#dfe6ed" stroke="#a0b4c8" stroke-width="1"/>
+
+  <rect x="44" y="204" width="33" height="33" rx="3" fill="#dfe6ed" stroke="#a0b4c8" stroke-width="1"/>
+  <rect x="79" y="204" width="33" height="33" rx="3" fill="#c8d6e5" stroke="#a0b4c8" stroke-width="1"/>
+  <rect x="114" y="204" width="33" height="33" rx="3" fill="#dfe6ed" stroke="#a0b4c8" stroke-width="1"/>
+  <!-- Flagged -->
+  <rect x="149" y="204" width="33" height="33" rx="3" fill="#dfe6ed" stroke="#a0b4c8" stroke-width="1"/>
+  <text x="165" y="227" text-anchor="middle" fill="#e74c3c" font-family="Arial" font-size="18">🚩</text>
+  <rect x="184" y="204" width="33" height="33" rx="3" fill="#dfe6ed" stroke="#a0b4c8" stroke-width="1"/>
+  <rect x="219" y="204" width="33" height="33" rx="3" fill="#c8d6e5" stroke="#a0b4c8" stroke-width="1"/>
+  <rect x="254" y="204" width="33" height="33" rx="3" fill="#dfe6ed" stroke="#a0b4c8" stroke-width="1"/>
+  <rect x="289" y="204" width="33" height="33" rx="3" fill="#dfe6ed" stroke="#a0b4c8" stroke-width="1"/>
+  <rect x="324" y="204" width="33" height="33" rx="3" fill="#dfe6ed" stroke="#a0b4c8" stroke-width="1"/>
+
+  <rect x="44" y="239" width="33" height="33" rx="3" fill="#dfe6ed" stroke="#a0b4c8" stroke-width="1"/>
+  <rect x="79" y="239" width="33" height="33" rx="3" fill="#dfe6ed" stroke="#a0b4c8" stroke-width="1"/>
+  <rect x="114" y="239" width="33" height="33" rx="3" fill="#dfe6ed" stroke="#a0b4c8" stroke-width="1"/>
+  <rect x="149" y="239" width="33" height="33" rx="3" fill="#dfe6ed" stroke="#a0b4c8" stroke-width="1"/>
+  <rect x="184" y="239" width="33" height="33" rx="3" fill="#c8d6e5" stroke="#a0b4c8" stroke-width="1"/>
+  <rect x="219" y="239" width="33" height="33" rx="3" fill="#dfe6ed" stroke="#a0b4c8" stroke-width="1"/>
+  <!-- Flagged -->
+  <rect x="254" y="239" width="33" height="33" rx="3" fill="#dfe6ed" stroke="#a0b4c8" stroke-width="1"/>
+  <text x="270" y="262" text-anchor="middle" fill="#e74c3c" font-family="Arial" font-size="18">🚩</text>
+  <rect x="289" y="239" width="33" height="33" rx="3" fill="#dfe6ed" stroke="#a0b4c8" stroke-width="1"/>
+  <rect x="324" y="239" width="33" height="33" rx="3" fill="#dfe6ed" stroke="#a0b4c8" stroke-width="1"/>
+
+  <!-- Title -->
+  <text x="200" y="293" text-anchor="middle" fill="#c8d6e5" font-family="monospace" font-size="18" font-weight="bold" letter-spacing="2">MINESWEEPER</text>
+</svg>
